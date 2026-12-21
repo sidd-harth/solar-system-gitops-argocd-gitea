@@ -17,7 +17,7 @@ spec:
         app: solar-system
     spec:
       containers:
-      - image: siddharth67/solar-system:3e906e3be059342b1916f020c034344fb267ddca
+      - image: azdn/solar-system:ece312ad2a236ac62e9b34d543bef4959575575b
         imagePullPolicy: Always
         name: solar-system
         ports:
