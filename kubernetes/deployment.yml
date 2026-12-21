@@ -16,6 +16,8 @@ spec:
       labels:
         app: solar-system
     spec:
+      imagePullSecrets:
+      - name: regcred
       containers:
       - image: azdn/solar-system:ece312ad2a236ac62e9b34d543bef4959575575b
         imagePullPolicy: Always
