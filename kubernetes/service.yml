@@ -7,10 +7,10 @@ metadata:
   namespace: solar-system
 spec:
   ports:
-  - port: 3000
+  - port: 3001
     protocol: TCP
-    targetPort: 3000
-    nodePort: 30000
+    targetPort: 3001
+    nodePort: 30001
   selector:
     app: solar-system 
   type: NodePort
